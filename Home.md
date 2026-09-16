@@ -25,6 +25,13 @@ It provides:
 
 ---
 
+## Philosophy
+
+> no hidden runtime, no implicit initialization,
+> no abstraction over syscalls.
+
+---
+
 ## Runtime Flow
 
 ```text
